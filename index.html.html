@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora de Costos Facebook Ads</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-card">
+        <h1>CALCULADORA DE COSTOS DE ANUNCIOS DE FACEBOOK</h1>
+        <p class="subtitle">Análisis de presupuesto para estimar costes, ROI y ROAS.</p>
+
+        <div class="calculator-grid">
+            <section class="column">
+                <h2 class="section-title">/ PARÁMETROS DE ENTRADA</h2>
+                
+                <div class="input-field">
+                    <label>GASTO EN PUBLICIDAD EN FACEBOOK</label>
+                    <div class="input-wrapper"><span>$</span><input type="number" id="adSpend" value="4000"></div>
+                </div>
+                <div class="input-field">
+                    <label>COSTE POR CLIC MEDIO (CPC)</label>
+                    <div class="input-wrapper"><span>$</span><input type="number" id="cpc" value="1.00" step="0.01"></div>
+                </div>
+                <div class="input-field">
+                    <label>TASA DE CONVERSIÓN DE LIDERATO (%)</label>
+                    <div class="input-wrapper"><input type="number" id="convRate" value="20"><span>%</span></div>
+                </div>
+                <div class="input-field">
+                    <label>PORCENTAJE DE LEAD CALIFICADO (%)</label>
+                    <div class="input-wrapper"><input type="number" id="qualRate" value="50"><span>%</span></div>
+                </div>
+                <div class="input-field">
+                    <label>TASA DE COMPLETACIÓN DE SECUENCIAS (%)</label>
+                    <div class="input-wrapper"><input type="number" id="seqRate" value="50"><span>%</span></div>
+                </div>
+                <div class="input-field">
+                    <label>TASA DE ACEPTACIÓN DE VENTA ADICIONAL (%)</label>
+                    <div class="input-wrapper"><input type="number" id="upsellRate" value="30"><span>%</span></div>
+                </div>
+                <div class="input-field">
+                    <label>INGRESOS PROMEDIO POR VENTA</label>
+                    <div class="input-wrapper"><span>$</span><input type="number" id="avgRev" value="500"></div>
+                </div>
+                <div class="input-field">
+                    <label>COSTE DEL PRODUCTO</label>
+                    <div class="input-wrapper"><span>$</span><input type="number" id="cogs" value="100"></div>
+                </div>
+                <div class="input-field">
+                    <label>HONORARIOS DE AGENCIA / GESTIÓN</label>
+                    <div class="input-wrapper"><span>$</span><input type="number" id="agency" value="500"></div>
+                </div>
+            </section>
+
+            <section class="column">
+                <div class="result-group">
+                    <h2 class="section-title">/ MÉTRICAS DE LEADS DE ANUNCIOS DE FACEBOOK</h2>
+                    <div class="res-item"><label>Total de Sesiones</label><div class="val" id="outSessions">0</div></div>
+                    <div class="res-item"><label>Consultas en bruto</label><div class="val" id="outLeads">0</div></div>
+                    <div class="res-item"><label>Coste por consulta</label><div class="val" id="outCPL">$ 0.00</div></div>
+                </div>
+
+                <div class="result-group">
+                    <h2 class="section-title">/ MÉTRICAS DE CONVERSIÓN</h2>
+                    <div class="res-item"><label>Leads cualificados / Mes</label><div class="val" id="outQualLeads">0</div></div>
+                    <div class="res-item"><label>Completaciones de secuencias</label><div class="val" id="outSeq">0</div></div>
+                    <div class="res-item"><label>Ventas totales / Mes</label><div class="val" id="outSales">0</div></div>
+                </div>
+
+                <div class="result-group">
+                    <h2 class="section-title">/ MÉTRICAS EMPRESARIALES</h2>
+                    <div class="res-item"><label>Ingresos brutos / Mes</label><div class="val highlight-blue" id="outGrossRev">$ 0.00</div></div>
+                    <div class="res-item"><label>Coste medio por venta (CPA)</label><div class="val" id="outCPA">$ 0.00</div></div>
+                    <div class="res-item"><label>Beneficio bruto por venta</label><div class="val" id="outProfitPerSale">$ 0.00</div></div>
+                    <div class="res-item"><label>Beneficio bruto / Mes</label><div class="val highlight-blue" id="outNetMonth">$ 0.00</div></div>
+                    <div class="res-item"><label>Retorno de la inversión publicitaria (ROAS)</label><div class="val" id="outROAS">0.00</div></div>
+                    <div class="res-item"><label>ROI neto (verdadero)</label><div class="val" id="outROI">0.00 %</div></div>
+                </div>
+            </section>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
